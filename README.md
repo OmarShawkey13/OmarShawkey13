@@ -6,73 +6,59 @@
 
 Cairo, Egypt 🇪🇬
 
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat-square\&logo=gmail\&logoColor=white)](mailto:omar.mohamed.flutter@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/omarshawkey/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/OmarShawkey13)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square\&logo=stackoverflow\&logoColor=white)](https://stackoverflow.com/users/7804702/omar-mohamed)
-![Profile Views](https://komarev.com/ghpvc/?username=OmarShawkey13\&label=Profile+Views\&color=185FA5\&style=flat-square)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:omar.mohamed.flutter@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarshawkey/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OmarShawkey13)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/7804702/omar-mohamed)
+![Profile Views](https://komarev.com/ghpvc/?username=OmarShawkey13&label=Profile+Views&color=185FA5&style=flat-square)
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
-I'm a Mobile Application Developer focused primarily on **Flutter**, with experience building production applications, reusable packages, and native Android components.
+Mobile Application Developer focused primarily on **Flutter**, building production apps, reusable packages, and native Android components. Beyond making apps work, I care about **architecture, maintainability, performance, and user experience**.
 
-I care about more than making an app work — I focus on **architecture, maintainability, performance, and user experience**.
-
-- 📱 Building mobile applications with **Flutter & Dart**
-- 🤖 Working with native Android using **Kotlin & Java**
-- 🧩 Experienced with **Bloc / Cubit** and feature-based architecture
-- 🏗️ Using **Clean Architecture** where it actually makes sense
-- 🔥 Working with **Firebase, REST APIs, SQLite, Cloudinary & OneSignal**
-- 🧪 Interested in testing, performance optimisation and maintainable code
-- 📦 Building and maintaining reusable Flutter packages
-- ⌨️ Currently developing **RCKeyboard**, a custom Android IME
+- ⌨️ Currently building **RCKeyboard**, a custom native Android IME
+- 📦 Maintaining reusable Flutter packages like **context_menu_android**
+- 🏗️ Pragmatic with **Clean Architecture**, **Bloc / Cubit**, testing, and performance optimization
 - 💼 Freelance Flutter Developer since **2024**
 
-> Some production and freelance projects are private.
-> My public repositories mainly showcase personal projects, experiments, packages, and architectural approaches.
-
----
+> Some production and freelance projects are private. Public repositories showcase personal projects, packages, and architectural approaches.
 
 ## ⚙️ Tech Stack
 
-### Mobile Development
+**Mobile Development**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-### Architecture & State Management
+**Architecture & Testing**
 
-![Bloc](https://img.shields.io/badge/State-Bloc_%2F_Cubit-0175C2?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Architecture-Clean_Architecture-02569B?style=flat-square)
-![Feature Based](https://img.shields.io/badge/Structure-Feature_Based-555555?style=flat-square)
-![TDD](https://img.shields.io/badge/Testing-TDD_%2F_Unit_Tests-4CAF50?style=flat-square)
+![Bloc / Cubit](https://img.shields.io/badge/Bloc_%2F_Cubit-0175C2?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-02569B?style=flat-square)
+![Feature Based](https://img.shields.io/badge/Feature_Based-555555?style=flat-square)
+![TDD / Unit Tests](https://img.shields.io/badge/TDD_%2F_Unit_Tests-4CAF50?style=flat-square)
 
-### Backend & Data
+**Backend & Data**
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)
-![REST API](https://img.shields.io/badge/REST-APIs-009688?style=flat-square)
-![Dio](https://img.shields.io/badge/Networking-Dio-FF6C37?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square\&logo=cloudinary\&logoColor=white)
-![OneSignal](https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square\&logo=onesignal\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+![Dio](https://img.shields.io/badge/Dio-FF6C37?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+![OneSignal](https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square&logo=onesignal&logoColor=white)
 
-### Tools
+**Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square\&logo=androidstudio\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square\&logo=figma\&logoColor=white)
-
----
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ## 🚀 Featured Projects
 
@@ -82,132 +68,101 @@ I care about more than making an app work — I focus on **architecture, maintai
 
 ### ⌨️ RCKeyboard
 
-A highly customizable **Android Input Method Editor (IME)** focused on bringing an iOS-inspired keyboard experience to Android.
+Customizable native Android **Input Method Editor (IME)** bringing an iOS-inspired keyboard experience to Android — focused on responsiveness, multilingual layouts, dictionary/suggestions, custom themes, gestures, trackpad mode, haptics, and smooth animations.
 
-Built with native Android technologies with a strong focus on keyboard responsiveness, multilingual layouts, customization, suggestions, animations, and performance.
-
-**Highlights**
-
-- Native Android IME architecture
-- Kotlin & Java
-- Multilingual keyboard layouts
-- Dictionary & suggestion system
-- Custom themes and key styling
-- Gesture and trackpad interactions
-- Haptic feedback
-- Performance-focused input pipeline
-
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📦 context_menu_android
 
-A Flutter package for implementing Android-friendly contextual menu interactions with a clean and reusable API.
+Flutter package for Android-friendly contextual menu interactions with a clean, reusable API that integrates easily into Flutter apps.
 
-Built to make contextual interactions easier to integrate into Flutter applications.
+**[View on pub.dev →](https://pub.dev/packages/context_menu_android)**
 
-[View on pub.dev](https://pub.dev/packages/context_menu_android)
-
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)
-![Package](https://img.shields.io/badge/-Flutter_Package-555555?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Package](https://img.shields.io/badge/Flutter_Package-555555?style=flat-square)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 ### 💬 Piko — Real-Time Chat
 
-Real-time Flutter messaging application featuring instant message synchronization, user presence, typing indicators, and media handling.
+Real-time Flutter messaging app featuring instant message sync, user presence, typing indicators, and media handling.
 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)
-![Bloc](https://img.shields.io/badge/-Bloc%2FCubit-0175C2?style=flat-square)
-![Cloudinary](https://img.shields.io/badge/-Cloudinary-3448C5?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Bloc / Cubit](https://img.shields.io/badge/Bloc_%2F_Cubit-0175C2?style=flat-square)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌊 Ripple — Social Media
 
-Social media application featuring posts, comments, likes, following, notifications, and predictable UI state management.
+Social media app with posts, comments, likes, following, notifications, and predictable UI state management.
 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)
-![Bloc](https://img.shields.io/badge/-Bloc%2FCubit-0175C2?style=flat-square)
-![Cloudinary](https://img.shields.io/badge/-Cloudinary-3448C5?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Bloc / Cubit](https://img.shields.io/badge/Bloc_%2F_Cubit-0175C2?style=flat-square)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 ### ♟️ Checkmate Elite — Chess
 
-A complete chess application built with Flutter featuring structured state management, smooth interactions, animations, and optimized rendering.
+Complete Flutter chess app with structured state management, smooth interactions, animations, and optimized rendering.
 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Bloc](https://img.shields.io/badge/-Bloc-0175C2?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/-Clean_Architecture-555555?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Bloc](https://img.shields.io/badge/Bloc-0175C2?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-555555?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🖼️ Wallix — Wallpapers
 
-Wallpaper application with categorized content, pagination, caching, image manipulation, and robust API error handling.
+Wallpaper app with categorized content, pagination, caching, image manipulation, and robust API error handling.
 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Dio](https://img.shields.io/badge/-Dio-FF6C37?style=flat-square)
-![Bloc](https://img.shields.io/badge/-Bloc-0175C2?style=flat-square)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dio](https://img.shields.io/badge/Dio-FF6C37?style=flat-square)
+![Bloc](https://img.shields.io/badge/Bloc-0175C2?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </td>
 </tr>
 </table>
 
----
-
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=OmarShawkey13&show_icons=true&hide_border=true&title_color=185FA5&icon_color=185FA5&text_color=444&bg_color=ffffff" height="160" alt="Omar Shawkey GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=OmarShawkey13&show_icons=true&hide_border=true&title_color=185FA5&icon_color=185FA5&text_color=444&bg_color=ffffff" height="165" alt="Omar Shawkey GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=OmarShawkey13&layout=compact&hide_border=true&title_color=185FA5&text_color=444&bg_color=ffffff&langs_count=8" height="165" alt="Most Used Languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=OmarShawkey13&layout=compact&hide_border=true&title_color=185FA5&text_color=444&bg_color=ffffff&langs_count=8" height="160" alt="Most Used Languages"/>
+<br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=OmarShawkey13&theme=default&hide_border=true&ring=185FA5&fire=185FA5&currStreakLabel=185FA5" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=OmarShawkey13&theme=default&hide_border=true&ring=185FA5&fire=185FA5&currStreakLabel=185FA5" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OmarShawkey13&bg_color=ffffff&color=185FA5&line=185FA5&point=185FA5&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OmarShawkey13&bg_color=ffffff&color=185FA5&line=185FA5&point=185FA5&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 
 </div>
 
----
+## 🎓 Education & Certification
 
-## 🎓 Education
-
-**Al-Alsun Higher Institute**
-Business Information Systems — *2023 – Present*
-
----
-
-## 📜 Certification
-
-**Flutter & Dart — Build iOS and Android Apps**
-Udemy · 42+ Hours
-
-Flutter Development · Dart · Firebase · State Management · Application Architecture
-
----
-
-## 🌐 Languages
+- **Al-Alsun Higher Institute** — Business Information Systems *(2023 – Present)*
+- **Flutter & Dart — Build iOS and Android Apps** — Udemy · 42+ Hours *(Dart, Firebase, State Management, Architecture)*
 
 ![Arabic](https://img.shields.io/badge/Arabic-Native-185FA5?style=flat-square)
 ![English](https://img.shields.io/badge/English-Intermediate-0F6E56?style=flat-square)
@@ -218,14 +173,12 @@ Flutter Development · Dart · Firebase · State Management · Application Archi
 
 ### Let's Build Something Great
 
-I'm always interested in building useful products, solving challenging mobile problems, and improving the way applications feel and perform.
+Always interested in building useful products, solving challenging mobile problems, and improving how apps feel and perform.
 
-[![Explore Repositories](https://custom-icon-badges.demolab.com/badge/Explore_My_Repositories-181717?style=for-the-badge\&logo=repo\&logoColor=white)](https://github.com/OmarShawkey13?tab=repositories)
+[![Explore Repositories](https://custom-icon-badges.demolab.com/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=repo&logoColor=white)](https://github.com/OmarShawkey13?tab=repositories)
 
-<br>
+<br />
 
-*"Be the best version of yourself."*
-
-**— Omar Shawkey**
+*"Be the best version of yourself."* — **Omar Shawkey**
 
 </div>
